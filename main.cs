@@ -18,12 +18,12 @@ public class Main : BasePlugin
 {
     public static Main Instance;
     public static ManualLogSource Logger;
-    public Harmony harmony = new Harmony("com.Limeau.BeanNinja");
+    public Harmony harmony = new Harmony("com.Limeau.NothingMod");
         
     public override void Load()
     {
         Instance = this;
-        Logger = BepInEx.Logging.Logger.CreateLogSource("BeanNinja");
+        Logger = BepInEx.Logging.Logger.CreateLogSource("NothingMod");
         
         Logger.LogInfo($"{Application.version} Among Us Version");        
         harmony.PatchAll();
