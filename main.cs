@@ -10,7 +10,7 @@ using Il2CppInterop.Runtime;
 using InnerNet;
 using Unity.Services.Analytics.Internal;
 
-namespace BeanNinja;
+namespace SarhaSawMeCopyPasteOops;
 
 [BepInPlugin("com.Limeau.Nothing", "NothingMod", "0.0.0")]
 [BepInProcess("Among Us.exe")]
