@@ -24,7 +24,6 @@ public class Main : BasePlugin
     {
         Instance = this;
         Logger = BepInEx.Logging.Logger.CreateLogSource("BeanNinja");
-        dispatcher = AddComponent<Dispatcher>();
         
         Logger.LogInfo($"{Application.version} Among Us Version");        
         harmony.PatchAll();
